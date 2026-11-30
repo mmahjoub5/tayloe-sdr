@@ -27,4 +27,4 @@ re-export it when the board changes) and the Pi from `rpi-step/pi3bplus.step`.
 
 Drive FreeCAD only through the MCP: `freecadcmd` saves no colours or visibility.
 
-The current build is 230 x 87.6 x 26.9 mm and fits the 256 x 256 x 256 mm build volume. The base is the deep part and the lid is a 5 mm cap; the lid holds on with 8 x 6x2 mm magnets (4 pairs), and the Pi is screwed to its standoffs with 4 x M2.5 x 6 mm screws from above.
+The current build is 230 x 87.6 x 26.9 mm and fits the 256 x 256 x 256 mm build volume. The base is the deep part and the lid is a 5 mm cap; the lid holds on with 8 disc magnets, 3/16" x 1/16" N52 (McMaster 5862K139), in 4 pairs, glued into 5.0 mm x 1.7 mm pockets, and the Pi is screwed to its standoffs with 4 x M2.5 x 6 mm screws from above.
