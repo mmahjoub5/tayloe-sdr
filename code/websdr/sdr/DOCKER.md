@@ -22,10 +22,7 @@ Or build on the Mac (arm64 too, so no emulation) and copy the image; this needs 
 
     sudo apt install docker.io docker-compose        # Docker 26, Compose 2.26 on trixie
     sudo usermod -aG docker pi                       # log out and back in
-    sudo systemctl disable --now rp2040-rtltcp      # only one program can open the board
     mkdir -p ~/websdr && echo "SDR_KEY=memagic" > ~/websdr/.env
-
-OpenWebRX keeps the RTL dongle; its "Tayloe board" device stops working while this runs.
 
 ## Run
 
